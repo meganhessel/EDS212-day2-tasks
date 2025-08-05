@@ -11,3 +11,9 @@ library(tidyr)
 library(palmerpenguins)
 ```
 
+```{r}
+library("usethis")
+usethis::use_git()
+usethis::use_github()
+```
+
